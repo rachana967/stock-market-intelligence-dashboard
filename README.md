@@ -110,3 +110,19 @@ You can deploy the repository using Streamlit Community Cloud:
 - Yahoo Finance data is provided for educational and personal research use; availability, history and rate limits may change.
 - “Real-time” in this project means the latest data available from the source; quotes can be delayed and are not guaranteed to be exchange real-time.
 - This is an educational analytics project, not investment advice.
+## Dashboard Preview
+# Stock Market Intelligence Dashboard
+
+## Dashboard Screenshots
+
+### Dashboard Overview
+![Dashboard](screenshots/dashboard.png)
+
+### Stock Price Analysis
+![Stock Price](screenshots/stock_price.png)
+
+### Moving Average Analysis
+![Moving Average](screenshots/moving_average.png)
+
+### Stock Comparison
+![Comparison](screenshots/comparison.png)
